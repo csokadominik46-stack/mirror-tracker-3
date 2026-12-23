@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mirror_tracker",
+  "version": "${version}",
+  "name": "Mirror Tracker",
+  "description": "Client-side orbital strike cannon helper: lamp snaps, nuke rod trigger and impact timer.",
+  "authors": ["User"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.mod.MirrorTrackerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
